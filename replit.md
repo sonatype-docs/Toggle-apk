@@ -1,6 +1,6 @@
-# [Project name]
+# Quick Toggles
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Quick access to Android hotspot settings and Android Auto's developer controls, with a home-screen widget in the native Android project.
 
 ## Run & Operate
 
@@ -22,7 +22,8 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `android-native/` — Android Studio Kotlin project, home-screen widget, and APK build instructions
+- `artifacts/mobile/` — Expo preview of the app controls; this does not build an Android APK
 
 ## Architecture decisions
 
@@ -30,7 +31,9 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Opens Android hotspot settings and Android Auto
+- Includes a native Android home-screen widget in `android-native/`
+- Android requires users to confirm hotspot and Android Auto server changes in system controls
 
 ## User preferences
 

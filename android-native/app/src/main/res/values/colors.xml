@@ -1,0 +1,18 @@
+<resources>
+    <color name="brand_primary">#087F78</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="button_secondary_surface">#E8EFEC</color>
+    <color name="card_border">#D8E2DE</color>
+    <color name="icon_background">#142630</color>
+    <color name="info_surface">#E8EFEC</color>
+    <color name="page_background">#F4F7F5</color>
+    <color name="primary_text">#142630</color>
+    <color name="muted_text">#62736F</color>
+    <color name="ripple_dark">#263B37</color>
+    <color name="ripple_light">#44FFFFFF</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="widget_muted_text">#B7C8C3</color>
+    <color name="widget_secondary_surface">#203238</color>
+    <color name="widget_surface">#142630</color>
+    <color name="widget_text">#E9F1EE</color>
+</resources>

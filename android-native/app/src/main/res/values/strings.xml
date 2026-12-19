@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Quick Toggles</string>
+    <string name="eyebrow">ANDROID SHORTCUTS</string>
+    <string name="home_title">Your device,\nyour controls.</string>
+    <string name="home_subtitle">Open the right Android screen fast. Your phone keeps control of the final switch.</string>
+    <string name="hotspot_title">Mobile hotspot</string>
+    <string name="hotspot_description">Go to Android hotspot controls. Confirm the switch on your phone.</string>
+    <string name="open_hotspot">Open hotspot settings</string>
+    <string name="android_auto_title">Android Auto</string>
+    <string name="android_auto_description">Open Android Auto, then use its developer settings for the head unit server.</string>
+    <string name="open_android_auto">Open Android Auto</string>
+    <string name="system_controls_title">Android keeps the final say</string>
+    <string name="system_controls_description">Regular apps cannot silently switch hotspot or Android Auto’s head unit server. Open the system controls and confirm each change there.</string>
+    <string name="state_privacy_note">This app does not read or display the current switch state.</string>
+    <string name="hotspot_settings_fallback">Find Network and Internet, then Hotspot and tethering.</string>
+    <string name="hotspot_settings_unavailable">Open Settings and search for Hotspot.</string>
+    <string name="android_auto_not_found">Android Auto was not found. Install or enable it, then try again.</string>
+    <string name="android_auto_steps">In Android Auto, open the menu, then Developer settings, then Start/Stop head unit server.</string>
+    <string name="widget_title">Quick Toggles</string>
+    <string name="widget_subtitle">Android opens the system controls</string>
+    <string name="widget_hotspot">Hotspot settings</string>
+    <string name="widget_auto">Open Android Auto</string>
+    <string name="widget_description">Shortcuts to hotspot settings and Android Auto.</string>
+</resources>
